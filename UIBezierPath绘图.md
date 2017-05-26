@@ -16,25 +16,25 @@ UIBezierPath对象是CGPathRef数据类型的封装，用于创建基于向量�
 <a id="2.1">
 
 #### 2.1 使用`bezierPath`方法创建自定义路径对象
-`UIBezierPath *bezierPath = [UIBezierPath bezierPath];`
+	UIBezierPath *bezierPath = [UIBezierPath bezierPath];
 
 > 大多数情况下，对于多边形或自定义图形，我们一般从“空路径”开始，通过移动位置到初始点，然后向下一个点添加线和弧线的方法创建路径内容。
 
 </a>
 
 #### 2.2 使用`bezierPathWithRect:`方法创建矩形路径
-`UIBezierPath *rectPath = [UIBezierPath bezierPathWithRect:CGRectMake(100, 100, 200, 100)];`
+	UIBezierPath *rectPath = [UIBezierPath bezierPathWithRect:CGRectMake(100, 100, 200, 100)];
 
 ![](Images/UIBezierPathImages/rectPath.png)
 
 #### 2.3	使用`bezierPathWithRoundedRect:cornerRadius:`方法创建圆角矩形路径
-`UIBezierPath *roundedRectPath = [UIBezierPath bezierPathWithRoundedRect:CGRectMake(100, 100, 200, 100) cornerRadius:10];`
+	UIBezierPath *roundedRectPath = [UIBezierPath bezierPathWithRoundedRect:CGRectMake(100, 100, 200, 100) cornerRadius:10];
 
 ![](Images/UIBezierPathImages/roundedRectPath.png)
 
 #### 2.4 使用	`bezierPathWithRoundedRect:byRoundingCorners:cornerRadii:`方法创建自定义的圆角矩形路径
 
-`UIBezierPath *roundedCornerPath = [UIBezierPath bezierPathWithRoundedRect:CGRectMake(100, 100, 200, 100) byRoundingCorners:UIRectCornerTopLeft | UIRectCornerBottomRight cornerRadii:CGSizeMake(20, 20)];`
+	UIBezierPath *roundedCornerPath = [UIBezierPath bezierPathWithRoundedRect:CGRectMake(100, 100, 200, 100) byRoundingCorners:UIRectCornerTopLeft | UIRectCornerBottomRight cornerRadii:CGSizeMake(20, 20)];
 
 ![](Images/UIBezierPathImages/roundedCornerPath.png)
 
@@ -48,14 +48,14 @@ UIBezierPath对象是CGPathRef数据类型的封装，用于创建基于向量�
 
 
 #### 2.5 使用`bezierPathWithOvalInRect:`方法创建椭圆或圆形路径
-`UIBezierPath *ovalPath = [UIBezierPath bezierPathWithOvalInRect:CGRectMake(100, 100, 200, 100)];`
+	UIBezierPath *ovalPath = [UIBezierPath bezierPathWithOvalInRect:CGRectMake(100, 100, 200, 100)];
 
 ![](Images/UIBezierPathImages/ovalPath.png)
 
 <a id="2.6">
 
 #### 2.6 使用	`bezierPathWithArcCenter:radius:startAngle:endAngle:clockwise:`方法创建弧形路径
-`UIBezierPath *arcPath = [UIBezierPath bezierPathWithArcCenter:CGPointMake(200, 200) radius:100 startAngle:0 endAngle:M_PI clockwise:NO];`
+	UIBezierPath *arcPath = [UIBezierPath bezierPathWithArcCenter:CGPointMake(200, 200) radius:100 startAngle:0 endAngle:M_PI clockwise:NO];
 
 ![](Images/UIBezierPathImages/arcPath.png)
 
@@ -198,14 +198,11 @@ UIBezierPath *bezierPath = [UIBezierPath bezierPath];
 
 > 默认是1.0。
 
-##### 4.1.2 `lineCapStyle` 渲染路径的线条端点的形状:`kCGLineCapButt`(默认)、`kCGLineCapRound`、`kCGLineCapSquare
-`。
+##### 4.1.2 `lineCapStyle` 渲染路径的线条端点的形状:`kCGLineCapButt`(默认)、`kCGLineCapRound`、`kCGLineCapSquare`。
 
 ![](Images/UIBezierPathImages/lineCap.png)
 
-##### 4.1.3 `lineJoinStyle` 渲染路径的线条接合点的形状：`kCGLineJoinMiter`(默认)、`kCGLineJoinRound
-`、`kCGLineJoinBevel
-`。
+##### 4.1.3 `lineJoinStyle` 渲染路径的线条接合点的形状：`kCGLineJoinMiter`(默认)、`kCGLineJoinRound`、`kCGLineJoinBevel`。
 
 ![](Images/UIBezierPathImages/lineJoin.png)
 
@@ -230,9 +227,9 @@ UIBezierPath *bezierPath = [UIBezierPath bezierPath];
 > 填充路径时，一般通过两种方式计算填充区域：非零绕组数规则（nonzero winding number rule）和奇偶规则（even-odd rule）。
 > 要确定哪些区域被填充，一般从给定区域内的点开始，向路径边界以外的任何点绘制一条射线，交叉路径线的总数决定了填充区域。
 >
-> 对于非零规则，绘制路径段的方向影响结果。从左到右路径的交叉点计数为+1，从右到左路径的交叉点计数为-1。如果交叉点的总和不为0，则该点被认为在路径内，并且对应的区域被填充。如果交叉点的总和为0，则该点在路径外部，并且该区域不被填充。下图左边显示了使用非零绕组数规则填充的两组内圈和外圈。当每个圆圈以相同方向绘制时，两个圆圈都被填充。当圆圈以相反方向绘制时，内圈未被填充。
+> 对于非零规则，绘制路径段的方向影响结果。从左到右路径的交叉点计数为+1，从右到左路径的交叉点计数为-1。如果交叉点的总和不为0，则该点被认为在路径内，并且对应的区域被填充。如果交叉点的总和为0，则该点在路径外部，并且该区域不被填充。上图左边显示了使用非零绕组数规则填充的两组内圈和外圈。当每个圆圈以相同方向绘制时，两个圆圈都被填充。当圆圈以相反方向绘制时，内圈未被填充。
 >
-> 对于奇偶规则，计算路径交叉的总数，如果结果为奇数，则该点被认为在路径内，并且对应的区域被填充。如果结果为偶数，则该点被认为是在路径之外，并且该区域不被填充。绘制路径段的方向不影响结果。如下图右边所示，绘制每个圆的方向并不重要，填充将始终如图所示。
+> 对于奇偶规则，计算路径交叉的总数，如果结果为奇数，则该点被认为在路径内，并且对应的区域被填充。如果结果为偶数，则该点被认为是在路径之外，并且该区域不被填充。绘制路径段的方向不影响结果。如上图右边所示，绘制每个圆的方向并不重要，填充将始终如图所示。
 
 <a id="4.1.7">
 
