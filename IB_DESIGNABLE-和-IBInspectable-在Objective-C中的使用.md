@@ -1,5 +1,3 @@
-# IB_DESIGNABLE 和 IBInspectable 在Objective-C中的使用
-
 从**Xcode 6**开始，我们可以通过`IB_DESIGNABLE`和`IBInspectable`属性实现自定义视图的实时渲染，即在代码中添加该功能后，可以在**Interface Builder**中直接查看和修改自定义视图，而非运行程序才能查看视图效果。
 
 ![](Images/IBDesignableDemoImages/IBDesignable&IBInspectable.gif)
