@@ -580,5 +580,3 @@
 [Barcode scanning in iOS using AVFoundation](https://ayeohyes.wordpress.com/2015/05/09/barcode-scanning-in-ios-using-avfoundation/)
 
 [HOW TO SAVE/LOAD IMAGE/VIDEOS FROM CAMERA ROLL – XCODE IOS](http://beageek.biz/saveload-imagevideos-camera-roll-xcode-ios/)
-
-[iOS 原生扫 QR 码的那些事](http://c0ming.me/qr-code-scan/)
