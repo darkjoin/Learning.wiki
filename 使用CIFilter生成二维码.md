@@ -394,5 +394,3 @@ This app has crashed because it attempted to access privacy-sensitive data witho
 [CIQRCodeGenerator](https://developer.apple.com/library/content/documentation/GraphicsImaging/Reference/CoreImageFilterReference/index.html#//apple_ref/doc/filter/ci/CIQRCodeGenerator)
 
 [HOW TO SAVE/LOAD IMAGE/VIDEOS FROM CAMERA ROLL – XCODE IOS](http://beageek.biz/saveload-imagevideos-camera-roll-xcode-ios/)
-
-[iOS 原生扫 QR 码的那些事](http://c0ming.me/qr-code-scan/)
