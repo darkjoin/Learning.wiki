@@ -165,7 +165,7 @@ Pod installation complete! There is 1 dependency from the Podfile and 1 total po
 }];
 ```
 
-另外，也可以将`#define MAS_SHORTHAND`写在**PrefixHeader.pch **文件中。
+另外，也可以将`#define MAS_SHORTHAND`写在**PrefixHeader.pch**文件中。
 
 ###### 创建**PrefixHeader.pch**文件
 
