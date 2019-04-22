@@ -79,7 +79,7 @@ Pod installation complete! There is 1 dependency from the Podfile and 1 total po
 
 运行结果：
 
-![](README images/MasonryImages/greenViewLayout.png)
+![](Images/MasonryImages/greenViewLayout.png)
 
 在上面的代码中，我们调用了`mas_makeConstraints:`方法给视图添加布局信息：
 
@@ -171,7 +171,7 @@ Pod installation complete! There is 1 dependency from the Podfile and 1 total po
 
 打开**File\New\File...**，选择**iOS\Other\PCH File**，点击**Next**，修改要保存的文件名称（这里使用默认的），点击**Create**即可。
 
-![](README images/MasonryImages/createPCHFile.png)
+![](Images/MasonryImages/createPCHFile.png)
 
 然后在**PrefixHeader.pch**文件中添加下面的代码：
 
@@ -189,7 +189,7 @@ Pod installation complete! There is 1 dependency from the Podfile and 1 total po
 
 选中项目，然后**TARGETS\Build Settings**，然后在搜索框中输入*prefix header*，然后定位到**Apple Clang - Language**这一栏，将**Precompile Prefix Header**的值改为**YES**，然后在**Prefix Header**右侧双击，在弹出的输入框中填写**PrefixHeader.pch**文件的路径即可。
 
-![](README images/MasonryImages/configurePCHFile.png)
+![](Images/MasonryImages/configurePCHFile.png)
 
 >  这里可以使用`$(SRCROOT)/项目名称/xxx.pch`这样的格式来设置路径，其中`$(SRCROOT)`表示项目所在的目录。
 
@@ -213,7 +213,7 @@ Pod installation complete! There is 1 dependency from the Podfile and 1 total po
 @property (nonatomic, strong, readonly) MASConstraint *baseline;
 ```
 
-![](README images/MasonryImages/layoutAttributes.png)
+![](Images/MasonryImages/layoutAttributes.png)
 
 除此之外，Masonry还支持margin和safeArea相关的属性：
 
@@ -435,7 +435,7 @@ self.topConstraint.mas_equalTo(20);
 
 效果如下：
 
-![](README images/MasonryImages/updateEdgesConstraint.gif)
+![](Images/MasonryImages/updateEdgesConstraint.gif)
 
 > 另外，还可以通过将约束存储在数组中来引用多个约束。
 
@@ -590,7 +590,7 @@ Will attempt to recover by breaking constraint
 
 比如现在有一个scrollView，它里面有多个子视图等间隔排列：
 
-![](README images/MasonryImages/layoutScrollView.png)
+![](Images/MasonryImages/layoutScrollView.png)
 
 我们可以使用下面的代码来实现：
 
