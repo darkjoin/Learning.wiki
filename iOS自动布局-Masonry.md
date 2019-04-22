@@ -645,24 +645,16 @@ Will attempt to recover by breaking constraint
 ## 10 注意事项
 
 - 对视图使用自动布局之前，需要先将视图添加到父视图上。
-
 - 使用Masonry时注意区分`mas_equalTo`和`equalTo`的区别：
-
   - `mas_equalTo`：
-
     - 是对equalTo的封装，支持NSNumber、CGSize、CGPoint、UIEdgeInsets；
     - mas_equalTo是一个Macro，比较的是值；
-
     - 一般对于数值元素使用mas_equalTo，例如`make.width.mas_equalTo(100);`。
-
   - `equalTo`：
-
     - 只支持基本类型；
     - equalTo比较的是view；
-    - 对于对象或多个属性的处理使用equalTo，例如：`make.left.and.right.equalTo(self.view);`。
-
+    - 对于对象或多个属性的处理使用equalTo，例如`make.left.and.right.equalTo(self.view);`。
 - 对视图使用自动布局后，如果尝试获取它的frame很可能获取到的是0。对于这种情况，我们可以在获取视图frame之前手动调用`layoutIfNeeded`方法来更新布局。
-
 - Masonry中的block不存在循环引用的问题，不必使用weakSelf。虽然block内引用了view，但block并没有被view所持有，因此不会发生循环引用。
 
 ## 11 参考资料
