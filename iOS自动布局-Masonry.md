@@ -669,7 +669,7 @@ Will attempt to recover by breaking constraint
 
 [ScrollView使用Masonry自动布局](https://www.jianshu.com/p/689bc02da6ea)
 
-[史上最简单的UIScrollView+Autolayout出坑指南](https://bestswifter.com/uiscrollviewwithautolayout/#httpsgithubcombestswiftermysamplecodetreemasterautolayoutscrollviewincodehttpsgithubcombestswiftermysamplecodetreemasterautolayoutscrollviewincodestar)
+[史上最简单的UIScrollView+Autolayout出坑指南](https://bestswifter.com/uiscrollviewwithautolayout/)
 
 [iOS开发笔记 | 由使用Masonry布局不能立即获取到frame想到的一些问题](<https://blog.csdn.net/qq_41597968/article/details/79759847>)
 
